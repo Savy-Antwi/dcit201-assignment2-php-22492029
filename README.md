@@ -1,2 +1,0 @@
-# dcit201-assignment2-php-22492029
-
