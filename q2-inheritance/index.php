@@ -11,10 +11,8 @@ $rice = new FoodItem('Jasmine Rice 5kg', 120, 'FD-002', '2027-05-01');
 $speaker = new ElectronicItem('Speaker', 350, 'EL-001', 12);
 $phone = new SmartPhone('Campus Phone', 2400, 'PH-001', 24, 128);
 
-foreach ([$milk, $rice] as $food) {
-    $status = $food->isExpired($today) ? 'expired' : 'valid';
-    echo $food->getSummary(), " | $status", PHP_EOL;
-}
+foreach ([$milk, $rice] as $food) { $status = $food->isExpired($today) ? 'expired' : 'valid';
+    echo $food->getSummary(), " | $status", PHP_EOL;}
 echo $speaker->getSummary(), PHP_EOL;
 echo $phone->getSummary(), PHP_EOL;
 $phone->applyDiscount(10);
