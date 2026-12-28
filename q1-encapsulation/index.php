@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// Q1 | ChatGPT study example for Nana Antwi Gyasi (22492029)
+
 
 require_once __DIR__ . '/StudentRecord.php';
 
@@ -38,7 +38,8 @@ try {
     echo $e->getMessage(), PHP_EOL;
 }
 try {
-    $record->studentId = '12345678';
+    $property = 'studentId';
+    $record->{$property} = '12345678';
 } catch (Error $e) {
     echo $e->getMessage(), PHP_EOL;
 }

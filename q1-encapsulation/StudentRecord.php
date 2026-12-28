@@ -1,10 +1,10 @@
 <?php
 declare(strict_types=1);
-// Q1 | ChatGPT study example for Nana Antwi Gyasi (22492029)
+
 
 class StudentRecord
 {
-    private array $scores = [];
+    public array $scores = [];
 
     public function __construct(public readonly string $studentId, private string $name)
     {
